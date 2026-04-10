@@ -1,0 +1,6 @@
+module creatingbutton
+typeinfo appcreatingbutton.qmltypes
+prefer :/qt/qml/creatingbutton/
+Main 254.0 Main.qml
+depends QtQuick
+

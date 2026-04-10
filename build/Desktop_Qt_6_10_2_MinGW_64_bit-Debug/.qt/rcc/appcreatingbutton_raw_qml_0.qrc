@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/creatingbutton/">
+    <file alias="Main.qml">C:/Users/Public/qtprograms/cppProgram/creatingbutton/Main.qml</file>
+  </qresource>
+</RCC>
+
